@@ -1,0 +1,39 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# Environments
+.env
+.env.*
+venv/
+.venv/
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Streamlit cache
+.streamlit/
+
+# Trae IDE
+.trae/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+logs/

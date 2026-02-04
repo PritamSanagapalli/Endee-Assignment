@@ -1,0 +1,16 @@
+httpx
+openai
+anthropic
+pypdf
+requests
+pydantic-settings
+python-dotenv
+fastapi
+uvicorn
+streamlit
+python-multipart
+google-generativeai
+sentence-transformers
+ollama
+torch
+numpy
